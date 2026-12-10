@@ -23,9 +23,9 @@ RUN wget https://github.com/eclipse-ee4j/glassfish/releases/download/7.1.1/glass
 
 ENV GLASSFISH_HOME=/opt/glassfish7/glassfish
 
-# Deploy da aplicação na raiz do contexto (/) para não depender do caminho /biblioteca
+# Deploy da aplicação com contexto /bibliotecaSofiaAna (nome do WAR define o contexto)
 COPY --from=build /app/target/*.war \
-    /opt/glassfish7/glassfish/domains/domain1/autodeploy/ROOT.war
+    /opt/glassfish7/glassfish/domains/domain1/autodeploy/bibliotecaSofiaAna.war
 
 # Porta do Render
 EXPOSE 10000

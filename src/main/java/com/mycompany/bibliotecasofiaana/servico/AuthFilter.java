@@ -31,6 +31,11 @@ public class AuthFilter implements Filter {
         HttpServletResponse httpResponse = (HttpServletResponse) response;
 
         String path = httpRequest.getRequestURI().substring(httpRequest.getContextPath().length());
+        // Normaliza o path para garantir que comece com "/" (necessário pois substring
+        // do contexto remove o "/" inicial, mas as comparações esperam o "/")
+        if (!path.startsWith("/")) {
+            path = "/" + path;
+        }
 
         boolean publica = path.equals("/") || path.isEmpty()
                 || path.equalsIgnoreCase("/menu.jsp")

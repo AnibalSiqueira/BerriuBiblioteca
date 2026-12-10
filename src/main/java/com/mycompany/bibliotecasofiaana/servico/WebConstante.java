@@ -9,5 +9,9 @@ package com.mycompany.bibliotecasofiaana.servico;
  * @author 16387412633
  */
 public class WebConstante {
-   public static final String BASE_PATH = "/br/edu/ifsuldeminas/sofiabernardo_3infog/controlador"; 
+   // Contexto da aplicação definido pelo nome do WAR (bibliotecaSofiaAna -> /bibliotecaSofiaAna)
+   // Os Servlets usam @WebServlet(WebConstante.BASE_PATH + "/LoginControlador"), etc.
+   // Deixar vazio para que o padrão funcione: /LoginControlador, /EmprestimoControlador, etc.
+   // O contexto /bibliotecaSofiaAna é prefixado automaticamente pelo GlassFish pelo nome do WAR.
+   public static final String BASE_PATH = ""; 
 }
