@@ -5,7 +5,7 @@
     <artifactId>bibliotecaSofiaAna</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
-    <name>bibliotecaSofiaAna1805-1.0-SNAPSHOT</name>
+    <name>bibliotecaSofiaAna</name>
     
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -37,7 +37,7 @@
         <dependency>
             <groupId>org.mindrot</groupId>
             <artifactId>jbcrypt</artifactId>
-            <version>0.4</version>
+              <version>0.4</version>
         </dependency>
              <dependency>
     <groupId>net.sf.jasperreports</groupId>
